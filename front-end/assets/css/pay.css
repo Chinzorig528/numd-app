@@ -1,0 +1,266 @@
+
+/* ===== Page ===== */
+.pay-wrap {
+  min-height: calc(100vh - 4rem);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background: var(--color-bg);
+}
+
+/* ===== Card ===== */
+.pay-card {
+  width: 100%;
+  max-width: 57.5rem;
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  padding: 1.75rem;
+}
+
+/* ===== Header ===== */
+.pay-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+
+.pay-head h2 {
+  margin: 0;
+  font-size: 1.4rem;
+  color: var(--color-text);
+}
+
+.btn-close {
+  border: none;
+  background: transparent;
+  font-size: 1.3rem;
+  cursor: pointer;
+  color: var(--color-muted);
+}
+
+.btn-close:hover {
+  color: var(--color-text);
+}
+
+/* ===== Note ===== */
+.pay-note {
+  margin: 0 0 1.375rem;
+  color: var(--color-muted);
+  font-size: 0.95rem;
+}
+
+/* ===== Grid ===== */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+@media (max-width: 48rem) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== Blocks ===== */
+/*Төлбөр төлөх хэсэг*/
+.block h4 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  color: var(--color-text);
+}
+
+/* ===== Plan cards ===== */
+/*Санал болгож буй хувилбарууд */
+.plan-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+}
+
+@media (max-width: 37.5rem) {
+  .plan-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.plan-card {
+  border: 0.0625rem solid var(--color-border);
+  border-radius: 0.75rem;
+  padding: 0.875rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  transition: all 0.2s ease;
+}
+
+.plan-card:hover {
+  border-color: var(--color-accent);
+}
+
+.plan-card input {
+  accent-color: var(--color-accent);
+}
+
+.plan-card input:checked + span {
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+/* ===== Payment method ===== */
+.method-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.method-card {
+  border: 0.0625rem solid var(--color-border);
+  border-radius: 0.75rem;
+  padding: 0.75rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+.method-card input {
+  accent-color: var(--color-accent);
+}
+
+.method-card input:checked + span {
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+/* ===== Form ===== */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  margin-bottom: 0.75rem;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  color: var(--color-muted);
+}
+
+.form-group input {
+  padding: 0.625rem 0.75rem;
+  border-radius: 0.625rem;
+  border: 0.0625rem solid var(--color-border);
+  font-size: 0.95rem;
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: var(--color-accent);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+/* ===== QPay ===== */
+.qpay-box {
+  border: 0.0625rem dashed var(--color-border);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.qpay-qr {
+  width: 5.625rem;
+  height: 5.625rem;
+  background: var(--color-bg-light);
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: var(--color-muted);
+}
+
+/* ===== Actions ===== */
+.actions {
+  margin-top: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.btn-pay,
+.btn-go {
+  border: none;
+  border-radius: 0.75rem;
+  padding: 0.75rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btn-pay {
+  background: var(--color-accent);
+  color: var(--color-surface);
+}
+
+.btn-pay:hover {
+  background: var(--color-pay-primary-hover);
+}
+
+.btn-pay:disabled {
+  background: var(--color-100);
+  cursor: not-allowed;
+}
+
+.btn-go {
+  background: var(--color-pay-confirm);
+  color: var(--color-surface);
+}
+
+.btn-go:hover {
+  background: var(--color-pay-confirm-hover);
+}
+
+/* ===== Status ===== */
+.status {
+  font-size: 0.9rem;
+  color: var(--color-pay-confirm-hover);
+  font-weight: 600;
+}
+
+@media (prefers-color-scheme: dark) {
+
+  .plan-card,
+  .method-card,
+  .form-group input,
+  .qpay-box {
+    background: var(--color-bg-light);
+    border-color: var(--color-border);
+    color: var(--color-text);
+  }
+
+  .form-group input::placeholder {
+    color: var(--color-muted);
+  }
+
+  .qpay-qr {
+    background: var(--color-bg);
+    color: var(--color-muted);
+  }
+
+  .status {
+    color: var(--color-pay-status);
+  }
+}

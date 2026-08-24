@@ -1,0 +1,551 @@
+orders-page {
+  body {
+    background: var(--color-bg-light);
+    color: var(--color-text);
+    line-height: 1.6;
+    margin-top: 6rem;
+  }
+
+  .navbar {
+    background: var(--color-bg);
+    box-shadow: var(--shadow-light);
+    padding: 15px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .container {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.6fr);
+    gap: 30px;
+    max-width: 1300px;
+    padding: 0 30px;
+    align-items: start;
+  }
+
+  .orders {
+    flex: 1;
+    background: var(--color-bg);
+    border-radius: var(--radius-lg);
+    box-shadow: 0 0 20px 10px rgba(0, 0, 0, 0.08);
+    padding: 25px 30px;
+    min-height: 18rem;
+    height: 26rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .orders h2 {
+    margin-bottom: 20px;
+    color: var(--color-text);
+  }
+  .courier-info h3{
+    margin-bottom: 5px;
+    font-size: 16px;
+  }
+  .courier-info p{
+    margin: 0;
+    font-size: 14px;
+    color: var(--color-muted);
+  }
+  .order-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    overflow-y: auto;
+    max-height: 16.5rem;
+    padding-right: 0.35rem;
+    scrollbar-width: thin;
+    flex: 1;
+  }
+  .delivery-info{
+    background: var(--color-bg);
+    border-radius: var(--radius-lg);
+    padding: 25px 30px;
+    width: 100%;
+    height: auto;
+    margin-top: 0;
+    box-shadow:  0 20px 10px rgba(0, 0, 0, 0.08)
+  }
+
+  .order-list button {
+    padding: 10px;
+    border-radius: 1rem;
+    background-color: var(--color-accent);
+    color: var(--color-bg);
+    border: var(--border-show);
+    cursor: pointer;
+  }
+
+  .order-card {
+    background: var(--color-bg);
+    border-radius: 16px;
+    padding: 16px 18px;
+    display: grid;
+    grid-template-columns: 64px 1fr;
+    gap: 12px;
+    align-items: center;
+    border: 1px solid var(--color-border);
+    transition: var(--transition);
+    position: relative;
+  }
+
+  .order-card img {
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
+    grid-column: 1;
+    grid-row: 1 / span 2;
+  }
+
+  .order-card:hover {
+    background: rgba(201, 13, 48, 0.12);
+    border-left: 5px solid var(--color-primary);
+  }
+
+  .order-info h3 {
+    font-size: 1rem;
+    color: var(--color-text);
+    margin: 0 0 0.2rem;
+  }
+  .order-info h4 {
+    font-size: 0.92rem;
+    color: var(--color-muted);
+    margin: 0 0 0.3rem;
+  }
+
+.order-total{
+    font-weight: var(--font-weight-bold);
+    color: var(--color-accent);
+    font-size: 1.05rem;
+    margin-top: 0.35rem;
+    display: block;
+}
+
+  .order-info p {
+    font-size: 0.95rem;
+    color: var(--color-muted);
+    border: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .order-info img {
+    display: flex;
+    width: 10rem;
+    height: 10rem;
+  }
+
+  .order-info p:last-child {
+    border: none;
+    color: var(--color-accent);
+    justify-content: flex-end !important
+  }
+
+  .view-btn {
+    background: var(--color-primary);
+    color: var(--color-bg);
+    border: none;
+    padding: 8px 20px;
+    border-radius: var(--radius);
+    cursor: pointer;
+    font-weight: var(--font-weight-bold);
+    transition: var(--transition);
+  }
+
+  .view-btn:hover {
+    background: #a70b29;
+  }
+
+  .date {
+    color: var(--color-muted);
+    font-size: 13px;
+  }
+
+  .steps {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    margin-top: 50px;
+  }
+
+  .steps img {
+    width: 30px;
+    height: 30px;
+    margin-top: 1rem;
+  }
+
+  .steps span {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .step {
+    width: 80%;
+    margin-top: 1rem;
+    padding: 10px;
+    border-radius: var(--radius);
+    color: var(--color-muted);
+    border-left: 4px solid transparent;
+    transition: var(--transition);
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 100px;
+  }
+
+  .next-btn {
+    margin-top: 30px;
+    padding: 12px 40px;
+    background: var(--color-primary);
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: var(--transition);
+  }
+
+  .next-btn:hover {
+    background: #a70b29;
+  }
+
+  .order-side {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+couriers-card,
+order-progress {
+  width: 100%;
+}
+
+  .package {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 5px;
+  }
+.order-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.order-info p:nth-of-type(-n+3) {
+  display: flex;
+  justify-content: space-between;
+  width: 70%;
+}
+
+.order-info .order-total {
+  align-self: flex-end;
+  text-align: right;
+}
+
+  .package-text p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--color-muted);
+    line-height: 1.3;
+  }
+
+  .package img {
+    width: 45px;
+    height: auto;
+  }
+
+  .rating {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 25px;
+    color: orange;
+  }
+
+  .rating span {
+    font-size: 26px;
+    color: var(--color-muted);
+    cursor: pointer;
+    transition: color 0.3s ease;
+  }
+
+  .rating span:hover,
+  .rating span.active {
+    color: var(--color-primary);
+  }
+
+  .details input[type="text"] {
+    width: 100%;
+    padding: 10px 15px;
+    margin-top: 15px;
+    border: 1px solid var(--color-accent);
+    background: var(--color-bg);
+    color: var(--color-text);
+    border-radius: var(--radius);
+    font-size: 14px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .details input[type="text"]:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(201, 13, 48, 0.1);
+    outline: none;
+  }
+
+  .submit {
+    width: 40%;
+    justify-content: end;
+    text-align: center;
+    margin-top: 20px;
+    padding: 12px 0;
+    background: var(--color-accent);
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    color: #ffffff;
+    border: none;
+  }
+  /*Захиалгыг авсны дараах үнэлгээ өгөх modal хэсэг*/
+  .modal {
+  display: none; 
+  position: fixed;
+  z-index: 999;
+  left: 0;
+  top: -10px;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+}
+.modal *{
+  margin-top: 1rem;
+}
+.modal-content {
+  background: var(--color-bg);
+  width: 90%;
+  max-width: 400px;
+  height: 300px;
+  margin: 120px auto;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.close {
+  float: right;
+  cursor: pointer;
+  font-size: 24px;
+}
+.close h3{
+  margin-right: 0;
+}
+#openModal{
+  border: none;
+  border-radius: var(--radius);
+  background-color: var(--color-accent);
+  color: var(--color-bg);
+  width: 80%;
+  height: 2rem;
+  margin-left: 10%;
+}
+/*Захиалга хүлээж авсан хүргэгчийн мэдээллийн хэсэг*/
+  .delivery {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border: 1px solid var(--color-accent);
+    border-radius: var(--radius);
+    padding: 15px;
+  }
+/*Тухайн захиалгын ямар үе шаттай байгааг мэдээллэх хэсэг*/
+  .details {
+    grid-column: 2;
+    background: var(--color-bg);
+    border-radius: var(--radius-lg);
+    padding: 30px;
+    width: 100%;
+  }
+
+  .order-step {
+    grid-area: stp;
+    flex: 0.8;
+    background: var(--color-bg);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-card);
+    padding: 30px;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+  }
+
+  .details h2 {
+    margin-bottom: 15px;
+  }
+
+  .order-progress {
+    position: relative;
+    padding-left: 32px;
+    margin-top: 10px;
+  }
+
+  .order-progress::before {
+    content: "";
+    position: absolute;
+    left: 13px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: var(--color-border);
+  }
+
+  .detail-header {
+    background: none;
+    padding: 0;
+    border-radius: 0;
+    margin-bottom: 20px;
+    border: none;
+  }
+
+  .step-indicator {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--color-bg-light);
+    border: 2px solid var(--color-border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 1;
+  }
+
+  .step-indicator svg {
+    width: 10px;
+    height: 10px;
+    opacity: 0;
+  }
+
+  .step.active .step-indicator svg {
+    opacity: 1;
+  }
+
+  .step.active .step-indicator svg path {
+    fill: var(--color-bg);
+  }
+
+  .step-label {
+    font-weight: var(--font-weight-bold);
+    margin-bottom: 4px;
+    font-size: 14px;
+  }
+
+  .step-desc {
+    font-size: 13px;
+    visibility: hidden;
+  }
+
+  .step.active {
+    color: var(--color-text);
+  }
+
+  .step.active .step-indicator {
+    background: var(--color-accent);
+    border-color: var(--color-accent);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .step.active .step-indicator svg path {
+      fill: #fff;
+    }
+  }
+
+  .step.completed {
+    color: var(--color-text);
+  }
+
+  .step.completed .step-indicator {
+    background: var(--color-bg);
+    border-color: var(--color-accent);
+  }
+
+  .step.active .step-desc {
+    visibility: inherit;
+  }
+  .section-orders{
+    height: 5rem;
+  }
+  .delivery img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+  }
+
+  @media (max-width: 756px) {
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      width: 100%;
+      gap: 1.25rem;
+      margin-top: -4rem;
+      padding: 0 10px;
+    }
+
+    .details {
+      width: 100%;
+      height: auto;
+    }
+
+    .order-list {
+      height: auto;
+      padding-right: 0;
+      grid-template-columns: 1fr;
+      gap: 0.6rem;
+    }
+    .order-side {
+      gap: 1.5rem;
+    }
+    /*Захиалгын жагсаалт харуулах хэсэг*/
+    .orders{
+      margin-top: 4rem;
+      overflow-y: scroll;
+      scrollbar-width: thin;
+      height: 15rem;
+    }
+  }
+
+}
+  @media screen and (min-width: 460px) {
+    .details {
+      padding: 30px;
+      width: 27rem;
+    }
+  }
+
+  @media screen and (max-width: 460px) {
+    .orders {
+      margin-top: 4rem;
+    }
+    .delivery img {
+      width: 7rem;
+      height: 7rem;
+      margin-top: -3%;
+      margin-left: -2%;
+    }
+  }
+  @media screen and (max-width: 42rem) {
+    .orders {
+      width: 100%;
+      padding: 5px;
+    }
+    .delivery{
+      display: flex;
+      flex-direction: column;
+    }
+  }
